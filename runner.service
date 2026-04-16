@@ -1,4 +1,3 @@
-# /etc/systemd/system/myapp.service
 [Unit]
 Description=Github Actions service
 After=network.target
